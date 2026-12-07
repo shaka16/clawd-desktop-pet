@@ -6,7 +6,7 @@ Mascota de escritorio en pixel art para Windows 10 y 11. Camina encima de la bar
 
 | Clawd en el escritorio | Animación de error | Programando |
 | --- | --- | --- |
-| ![Clawd en el borde de la barra de tareas](media/clawd-en-barra.png) | ![Clawd con ojos en X y el texto ERROR](media/clawd-error.png) | ![Clawd de perfil programando en su laptop](media/clawd-programando.png) |
+| ![Clawd en el borde de la barra de tareas](clawd-en-barra.png) | ![Clawd con ojos en X y el texto ERROR](clawd-error.png) | ![Clawd de perfil programando en su laptop](clawd-programando.png) |
 
 ## Instalación
 
